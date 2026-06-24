@@ -1,0 +1,17 @@
+{
+  "name": "chitkararound1-api",
+  "version": "1.0.0",
+  "description": "BFHL hierarchy processor API - Chitkara Round 1",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
